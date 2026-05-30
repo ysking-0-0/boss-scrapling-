@@ -1,0 +1,15 @@
+# Boss-Scrapling 依赖
+# 基础：必须安装 scrapling[all]
+
+# 核心依赖
+scrapling[all]
+
+# Python 版本要求: >= 3.10
+
+# Scrapling 会自动安装以下依赖：
+# - lxml, cssselect, orjson, tld, w3lib
+# - curl_cffi (TLS 指纹伪装)
+# - playwright, patchright (浏览器自动化)
+# - browserforge (浏览器指纹生成)
+# - mcp (AI 集成，可选)
+# - IPython (交互式 Shell，可选)

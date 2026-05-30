@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 输出文件
+boss_*.json
+boss_*.md
+boss_*.html
+boss_*.png
+*.log
+
+# Cookie（敏感信息）
+boss_cookies.json
+!examples/boss_cookies.json.example
+
+# Playwright
+.playwright/
